@@ -2,8 +2,8 @@
 
 Universal 64-bit Mali & Immortalis Vulkan Driver for Android, built on **Mesa PanVK** (`kbase`) with **sparktxt** performance optimizations.
 
-[![Latest Release](https://img.shields.io/github/v/release/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME?style=for-the-badge&label=Download&color=orange)](https://github.com/SPARKTXTFF/SparkVK-Universal-Mali-Driver/releases/latest)
-[![Telegram Channel](https://img.shields.io/badge/Telegram-Join%20Testing%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)]([https://t.me/YOUR_TELEGRAM_USERNAME](https://t.me/+rB2Cj4m4nZswMDk1))
+[![Latest Release](https://img.shields.io/github/v/release/SPARKTXTFF/SparkVK-Universal-Mali-Driver?style=for-the-badge&label=Download&color=orange)](https://github.com/SPARKTXTFF/SparkVK-Universal-Mali-Driver/releases/latest)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-Join%20Testing%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+rB2Cj4m4nZswMDk1)
 
 > **Status:** Public Testing Build (`v1.0.0`) — Built & maintained by **sparktxt**
 
