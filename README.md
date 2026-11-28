@@ -35,7 +35,7 @@ Single universal `.so` package supporting 8 Mali GPU architectures (`v6`–`v14`
 
 ## How to Install
 
-1. Go to the **[Releases](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases/latest)** page and download `sparkVK-Universal-v1.0.0-sparktxt.zip`.
+1. Go to the **[Releases](https://github.com/SPARKTXTFF/SparkVK-Universal-Mali-Driver/releases/latest)** page and download `sparkVK-Universal-v1.0.0-sparktxt.zip`.
 2. Open your emulator / app (e.g., Fuzzy, Winlator, or any Adrenotools-compatible Vulkan driver loader).
 3. Navigate to **Settings → Vulkan Driver → Import Driver (`.zip`)** and select the downloaded file.
 4. Restart the game/app to allow fresh shader compilation.
